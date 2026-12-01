@@ -18,10 +18,7 @@ public class OnlyPositives {
                 continue;
             }
 
-            if (number > 0) {
-                System.out.println(number * number);
-                continue;
-            }
+            System.out.println(number * number);
         }
     }
 }
